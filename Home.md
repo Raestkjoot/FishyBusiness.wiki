@@ -1,5 +1,21 @@
 # Fishy Business
 
 ## TODOs or something
-- Fish
-- Business
+* Fish
+* Business
+* Fish size variation
+
+## Ideas!
+* Restaurant and Kitchen later in game; upgrade.
+* Backalley: this is where you meet NPC's, give money to marfia, get drugs, get potential missions, meet venders, get surplies, etc. 
+* Sell catnip inside fish to shady people.
+* Miaofia = Marfia
+* You have to pay protection money / you have to pay a specific amount of money every month
+### Functions 
+* 
+### Executions
+* Variation in fish texture: Use ID maps and RGBA channels for detail and colour variations.
+### Story
+* You are in dept to a dealer.
+* You move up through the system and end up as a marfia boss.
+* Catnip and Cacao beans are being sold as drugs on the black market by the marfia.
