@@ -1,9 +1,15 @@
 # Fishy Business
 
 ## TODOs or something
+### Technical
 * Fish
 * Business
 * Fish size variation
+
+### Art
+* finish and import 3rd fish
+* import cat
+* test fish shader (ID maps)
 
 ## Ideas!
 * Restaurant and Kitchen later in game; upgrade.
