@@ -12,10 +12,12 @@
 * Miaofia = Marfia
 * You have to pay protection money / you have to pay a specific amount of money every month
 ### Functions 
-* 
+* Gather recepies; like in _Restaurant City_
+* Restaurant could function a little like _Peguin Dinner_
 ### Executions
 * Variation in fish texture: Use ID maps and RGBA channels for detail and colour variations.
 ### Story
 * You are in dept to a dealer.
 * You move up through the system and end up as a marfia boss.
 * Catnip and Cacao beans are being sold as drugs on the black market by the marfia.
+* Two Mafiosos fighting for the power in the city
