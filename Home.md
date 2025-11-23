@@ -20,6 +20,8 @@
 * You have to pay protection money / you have to pay a specific amount of money every month
 * Parallax BG 
 * They talk with symbols and sounds?
+* Bird takes forgotten supplies 
+* Dogs are police
 ### Functions 
 * Gather recepies; like in _Restaurant City_
 * Restaurant could function a little like _Peguin Dinner_
