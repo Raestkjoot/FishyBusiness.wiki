@@ -1,4 +1,4 @@
-- [ ] TODO one
+- [x] TODO one
 - [ ] TODO two
 
 Index:
